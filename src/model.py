@@ -1,6 +1,13 @@
 # src/model.py
 import torch.nn as nn
 from torchvision.models import resnet18, ResNet18_Weights
+
+import sys
+import os
+
+# Dynamically append the parent (root) directory to Python's module search path
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
 import config
 
 def build_prototype_model():

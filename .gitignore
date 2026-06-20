@@ -1,0 +1,28 @@
+# Python Bytecode and Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Deep Learning / ML Model Artifacts & Weights
+models/yolov8n.pt
+*.pth
+*.pt
+*.onnx
+
+# Dataset Folders (Ignore raw image assets to keep GitHub lightweight)
+data/
+
+# YOLO Execution Outputs and Runs
+runs/
+*.log
+
+# Operating System Files
+.DS_Store
+Thumbs.db
